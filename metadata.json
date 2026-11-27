@@ -1,0 +1,6 @@
+{
+  "name": "RotaCerta",
+  "description": "Importe planilhas Excel (.xlsx) de clientes, otimize automaticamente a rota pelos endereços mais próximos e abra cada parada diretamente no Google Maps.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
